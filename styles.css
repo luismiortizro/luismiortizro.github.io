@@ -42,6 +42,8 @@ h2.second { margin-top: 3rem; }
 h3 { font-size: 1.125rem; line-height: 1.35; }
 .work { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
 .work p { margin-top: .625rem; color: var(--muted); }
+.kind { color: var(--accent); font-weight: 600; }
+.row h3 + p:not(.where) { color: var(--muted); }
 .row { display: grid; grid-template-columns: 13rem 1fr; gap: 2rem; }
 .row + .row { margin-top: 1.75rem; }
 .row div { max-width: 40rem; }
@@ -57,6 +59,7 @@ dt { font-weight: 600; }
   .work { grid-template-columns: 1fr; gap: 1.75rem; }
   .row, .tech div { grid-template-columns: 1fr; gap: .125rem; }
   .tech div + div { margin-top: 1rem; }
+  .row + .row { margin-top: 2.25rem; }
   section + section { padding: 2.25rem 0 2.5rem; }
 }
 @media print { .top { display: none; } body { font-size: 10.5pt; } }

@@ -221,6 +221,20 @@ section + section {
   margin-top: var(--space-s);
 }
 
+.highlights {
+  margin-top: var(--space-s);
+  padding-left: 1.125rem;
+  list-style: disc;
+}
+
+.highlights li + li {
+  margin-top: .25rem;
+}
+
+.highlights li::marker {
+  color: var(--muted);
+}
+
 .company .tags {
   margin-top: .75rem;
 }

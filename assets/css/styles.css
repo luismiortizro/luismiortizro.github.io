@@ -109,7 +109,7 @@ a:focus-visible {
 .site-header nav {
   display: flex;
   flex-wrap: wrap;
-  gap: .25rem 1.5rem;
+  gap: .25rem clamp(.75rem, 2vw, 1.5rem);
 }
 
 .site-header a {
@@ -150,6 +150,10 @@ section + section {
   line-height: 1.3;
   letter-spacing: -.01em;
   text-wrap: balance;
+}
+
+.lead + p + p:not(.links) {
+  margin-top: .75rem;
 }
 
 .links {

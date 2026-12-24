@@ -52,7 +52,7 @@
       </ul>
       <div class="content">
         <p class="lead">I modernize digital products, from planning to release.</p>
-        <p>In more than six years with .NET and Azure, I have been solely responsible for migrating around five mobile apps to .NET MAUI, led the move from MongoDB to Azure Cosmos DB and driven a performance improvement: the release that included it has cut the response time of a production API by around 50%.</p>
+        <p>In more than six years with .NET and Azure, I have been solely responsible for migrating five mobile apps to .NET MAUI, led the move from MongoDB to Azure Cosmos DB and driven a performance improvement: the release that included it has cut the response time of a production API by around 50%.</p>
         <p>I work with my team every day and coordinate with business and product stakeholders and with external teams, including international ones. I develop with AI assistants and build my own tools to work better with them.</p>
         <p class="links">
           <a href="mailto:luismiorzn@hotmail.com">luismiorzn@hotmail.com</a>
@@ -77,7 +77,7 @@
               </div>
               <ul class="highlights">
                 <li>Improved the performance of an API: took measurements to locate the problem, redesigned the query with AI assistance and tested that the results did not change. The release that included the change cut response time in production by around 50%.</li>
-                <li>Developed document export and printing, migrated Azure Functions to .NET 10 with Managed Identity, and built the proof of concept for a new integration together with another team and business and product stakeholders.</li>
+                <li>Developed document export and printing, migrated several Azure Functions to .NET 10 with Managed Identity, including the one that sends push notifications, and built the proof of concept for a new integration together with another team and business and product stakeholders.</li>
                 <li>Built my own tools with AI assistance for daily work: a knowledge base, reusable procedures and validation rules.</li>
               </ul>
               <ul class="tags" aria-label="Skills">
@@ -97,7 +97,7 @@
                 <p class="date">Jan 2024 – Oct 2025</p>
               </div>
               <ul class="highlights">
-                <li>Solely responsible for migrating around five apps from Xamarin to .NET MAUI, from planning to publication.</li>
+                <li>Solely responsible for migrating five apps from Xamarin to .NET MAUI, from planning to publication. The hardest part was adapting them to the new app lifecycle without altering their original functionality, including push notifications, which need their own implementation on Android and iOS. The result: much greater stability and an up-to-date foundation for releasing new versions with confidence.</li>
                 <li>Led the migration from MongoDB to Azure Cosmos DB, writing to both databases and following a step-by-step plan to avoid losing data.</li>
                 <li>Worked directly with external and international teams and supported the onboarding of junior developers.</li>
               </ul>
@@ -166,17 +166,32 @@
             <h3 lang="es">Mis partituras</h3>
             <p class="date">2026, in development</p>
           </div>
-          <p>Android app for reading, organizing and annotating PDF sheet music on a tablet.</p>
+          <p>Android app that lets a choir singer read, organize and annotate sheet music on a tablet.</p>
           <ul class="highlights">
             <li>Library organized in folders, with custom ordering and swiping from one piece to the next.</li>
             <li>Pen and highlighter annotations in several colors, with eraser, undo and redo.</li>
-            <li>Automatic line straightening and cleanup of hand-drawn arrows.</li>
-            <li>Automatic backup to a folder chosen by the user, such as Google Drive, and recovery of pieces and annotations.</li>
             <li>Designed and developed with AI assistants, with automated tests and adjustments based on real use.</li>
+          </ul>
+          <p>The most interesting challenges so far:</p>
+          <ul class="roles">
+            <li class="role-item">
+              <h4>A score that froze the app for almost 16 seconds</h4>
+              <p>The PDF contained 49 annotations made in another program, and measurements pointed to the viewer. The app now prepares a reading copy with those marks merged into the page, leaving the original untouched. Afterwards, 47 quick changes between pieces on the tablet caused no freezes.</p>
+            </li>
+            <li class="role-item">
+              <h4>Telling a shaky hand from a slur</h4>
+              <p>A shaky line should become straight, but a nearly flat musical slur has to keep its curve. The app looks at how far the stroke deviates, to which side, and how far it travels. If it gets it wrong, undo restores the original stroke.</p>
+            </li>
+            <li class="role-item">
+              <h4>Keeping annotations safe without a server</h4>
+              <p>Backups are saved automatically to the Google Drive folder the user chooses, even offline: they upload when the connection returns. They include a PDF with the annotations visible in any viewer and the data needed to keep editing them. Tested by uninstalling the app and recovering the content.</p>
+            </li>
           </ul>
           <ul class="tags" aria-label="Skills">
             <li>.NET MAUI</li>
             <li>Android</li>
+            <li>SQLite</li>
+            <li>Performance</li>
             <li>AI-assisted development</li>
             <li>Product design</li>
           </ul>

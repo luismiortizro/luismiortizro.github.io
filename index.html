@@ -52,7 +52,7 @@
       </ul>
       <div class="content">
         <p class="lead">Modernizo productos digitales, desde el plan hasta la publicación.</p>
-        <p>En más de seis años con .NET y Azure, he migrado como único responsable unas cinco aplicaciones móviles a .NET MAUI, he liderado el paso de MongoDB a Azure Cosmos DB y he impulsado una mejora de rendimiento: la versión que la incluía ha reducido alrededor de un 50 % el tiempo de respuesta de una API en producción.</p>
+        <p>En más de seis años con .NET y Azure, he migrado como único responsable cinco aplicaciones móviles a .NET MAUI, he liderado el paso de MongoDB a Azure Cosmos DB y he impulsado una mejora de rendimiento: la versión que la incluía ha reducido alrededor de un 50 % el tiempo de respuesta de una API en producción.</p>
         <p>Trabajo a diario con mi equipo y me coordino con negocio, producto y equipos externos, también internacionales. Desarrollo con asistentes de IA y creo mis propias herramientas para trabajar mejor con ellos.</p>
         <p class="links">
           <a href="mailto:luismiorzn@hotmail.com">luismiorzn@hotmail.com</a>
@@ -77,7 +77,7 @@
               </div>
               <ul class="highlights">
                 <li>Mejora del rendimiento de una API: mediciones para localizar el problema, rediseño de la consulta con asistencia de IA y pruebas de que los resultados no cambiaban. La versión que incluía el cambio ha reducido alrededor de un 50 % el tiempo de respuesta en producción.</li>
-                <li>Exportación e impresión de documentos, migración de Azure Functions a .NET 10 con Managed Identity y prueba de concepto de una nueva integración junto con otro equipo, negocio y producto.</li>
+                <li>Exportación e impresión de documentos, migración a .NET 10 con Managed Identity de varias Azure Functions, entre ellas la que envía las notificaciones push, y prueba de concepto de una nueva integración junto con otro equipo, negocio y producto.</li>
                 <li>Creación de herramientas propias con IA para el trabajo diario: base de conocimiento, procedimientos reutilizables y reglas de validación.</li>
               </ul>
               <ul class="tags" aria-label="Competencias">
@@ -97,7 +97,7 @@
                 <p class="date">ene. 2024 – oct. 2025</p>
               </div>
               <ul class="highlights">
-                <li>Migración, como único responsable, de unas cinco aplicaciones de Xamarin a .NET MAUI, desde la planificación hasta su publicación.</li>
+                <li>Migración, como único responsable, de cinco aplicaciones de Xamarin a .NET MAUI, desde la planificación hasta su publicación. Lo más difícil fue adaptarlas al nuevo ciclo de vida sin alterar su funcionalidad original, incluidas las notificaciones push, que requieren una implementación propia en Android y en iOS. El resultado: mucha más estabilidad y una base actualizada para publicar nuevas versiones con tranquilidad.</li>
                 <li>Liderazgo de la migración de MongoDB a Azure Cosmos DB, con escritura en ambas bases de datos y un plan por pasos para no perder información.</li>
                 <li>Trabajo directo con equipos externos e internacionales y acompañamiento a desarrolladores junior.</li>
               </ul>
@@ -166,17 +166,32 @@
             <h3>Mis partituras</h3>
             <p class="date">2026, en desarrollo</p>
           </div>
-          <p>Aplicación Android para leer, organizar y anotar partituras en PDF desde una tablet.</p>
+          <p>Aplicación Android para que una cantante de coral lea, organice y anote sus partituras en una tablet.</p>
           <ul class="highlights">
             <li>Biblioteca por carpetas, con orden personalizable y paso de una obra a otra con un gesto.</li>
             <li>Anotación con lápiz y resaltador en varios colores, borrador, deshacer y rehacer.</li>
-            <li>Enderezado automático de líneas y limpieza de flechas dibujadas a mano.</li>
-            <li>Copia de seguridad automática en una carpeta elegida por el usuario, como Google Drive, y recuperación de obras y anotaciones.</li>
             <li>Diseño y desarrollo con asistentes de IA, pruebas automatizadas y ajustes a partir del uso real.</li>
+          </ul>
+          <p>Los retos más interesantes hasta ahora:</p>
+          <ul class="roles">
+            <li class="role-item">
+              <h4>Una partitura que bloqueaba la aplicación casi 16 segundos</h4>
+              <p>El PDF traía 49 anotaciones hechas con otro programa, y las mediciones señalaron al visor. Ahora la aplicación prepara una copia de lectura con esas marcas integradas en la página, sin modificar el original. Después, 47 cambios rápidos de obra en la tablet, sin bloqueos.</p>
+            </li>
+            <li class="role-item">
+              <h4>Distinguir un pulso tembloroso de una ligadura</h4>
+              <p>Una línea temblorosa debe quedar recta, pero una ligadura musical casi plana tiene que conservar su curva. La aplicación analiza cuánto se desvía el trazo, hacia qué lado y cuánto recorre. Si no acierta, deshacer recupera el trazo original.</p>
+            </li>
+            <li class="role-item">
+              <h4>No perder las anotaciones, sin servidor propio</h4>
+              <p>La copia se guarda sola en la carpeta de Google Drive que elige el usuario, también sin conexión: se sube al volver la red. Incluye un PDF con las anotaciones visibles en cualquier visor y los datos para seguir editándolas. Probado desinstalando la aplicación y recuperando el contenido.</p>
+            </li>
           </ul>
           <ul class="tags" aria-label="Competencias">
             <li>.NET MAUI</li>
             <li>Android</li>
+            <li>SQLite</li>
+            <li>Rendimiento</li>
             <li>Desarrollo con IA</li>
             <li>Diseño de producto</li>
           </ul>

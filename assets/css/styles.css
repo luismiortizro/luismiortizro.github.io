@@ -247,6 +247,12 @@ figure {
   margin: 1.5rem 0 0;
 }
 
+.figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  column-gap: 1.5rem;
+}
+
 figure img,
 figure video {
   display: block;
